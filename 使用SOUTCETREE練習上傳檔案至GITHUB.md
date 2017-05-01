@@ -20,7 +20,7 @@
 7. 按一下Stage All，檔案會跑到Staged files那邊
 ![檔案在Staged files內了](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Stage%20File.PNG)
 
-8. 按下commit，在按下PUSH，就會將檔案push到github的Repositories上了
+8. 按下commit，再按下PUSH，就會將檔案push到github的Repositories上了
 ![sourceTree : commit + push](https://github.com/hildachang/TEST2/blob/master/temp/push.PNG?raw=true)
 ![github](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/githubPush.PNG)
 
