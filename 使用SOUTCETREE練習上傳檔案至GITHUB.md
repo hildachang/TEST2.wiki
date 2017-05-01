@@ -1,5 +1,6 @@
 1. [下載SourceTree](https://www.sourcetreeapp.com/) 
 2. 在github上面new一個Repositories
+![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/New_Repositories.PNG)
 3. 複製Repositories的URL
 4. 在SourceTree中Clone一個Repositories出來(使用剛剛複製的URL)並設定本機位置
 5. 在SourceTree上就看到不同的畫面了(範例圖)
