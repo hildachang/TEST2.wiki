@@ -1,5 +1,5 @@
-1. [下載SourceTree](https://www.sourcetreeapp.com/)，下載後完成基本設定 (name and email)
-![設定name 和 email](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/setting.PNG)
+1. [下載SourceTree](https://www.sourcetreeapp.com/)後完成基本設定 (name and email)
+![設定name 和 email](https://github.com/hildachang/TEST2/blob/master/temp/setting.PNG?raw=true)
 
 2. 在github上面new一個Repositories
 ![按下綠綠的new按鈕創建一個Repositories](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/New_Repositories.PNG)
