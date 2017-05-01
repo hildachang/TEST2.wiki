@@ -1,4 +1,4 @@
-1. [下載SourceTree](https://www.sourcetreeapp.com/)後完成基本設定 (name and email)
+1. 下載 [SourceTree](https://www.sourcetreeapp.com/) 後完成基本設定 (name and email)
 ![設定name 和 email](https://github.com/hildachang/TEST2/blob/master/temp/setting.PNG?raw=true)
 
 2. 在github上面new一個Repositories
