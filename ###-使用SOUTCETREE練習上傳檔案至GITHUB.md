@@ -1,4 +1,3 @@
-### 使用SOUTCETREE練習上傳檔案至GITHUB
 1. [下載SourceTree](https://www.sourcetreeapp.com/) 
 2. 在github上面new一個Repositories
 3. 複製Repositories的URL
