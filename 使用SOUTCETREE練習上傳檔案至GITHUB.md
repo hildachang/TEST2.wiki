@@ -1,22 +1,34 @@
 1. [下載SourceTree](https://www.sourcetreeapp.com/) 
 2. 在github上面new一個Repositories
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/New_Repositories.PNG)
+![按下綠綠的new按鈕創建一個Repositories](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/New_Repositories.PNG)
+
 3. 複製Repositories的URL
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/quick%20setup.PNG)
-4. 在SourceTree中Clone一個Repositories出來(使用剛剛複製的URL)並設定本機位置
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/clone.PNG)
-5. 在SourceTree上就看到不同的畫面了(範例圖)
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Sample.PNG)
+![按下複製圖示按鈕即可複製URL](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/quick%20setup.PNG)
+
+4. 在SourceTree中Clone github的Repositories
+![使用剛剛複製的URL，並設定本機位置](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/clone.PNG)
+
+5. 在SourceTree上就看到不同的畫面了
+![範例圖](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Sample.PNG)
+
 6. 在本機上新加檔案，在File Status的Unstaged files會有剛剛變更的檔案
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/changeFile.PNG)
+![在本機新加檔案](https://github.com/hildachang/TEST2/blob/master/temp/addFile.PNG?raw=true)
+
+![目前檔案在Unstaged files內](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/changeFile.PNG)
+
 7. 按一下Stage All，檔案會跑到Staged files那邊
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Stage%20File.PNG)
+![檔案在Staged files內了](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Stage%20File.PNG)
+
 8. 按下commit，在按下PUSH，就會將檔案push到github的Repositories上了
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/githubPush.PNG)
+![sourceTree : commit + push](https://github.com/hildachang/TEST2/blob/master/temp/push.PNG?raw=true)
+
+![github](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/githubPush.PNG)
+
 9. 可以至log/history看log
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/log.PNG)
+![sourceTree的log](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/log.PNG)
+
 10. 回到github重新整理就可以看到剛剛push上去的檔案了
-![](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/githubPush.PNG)
+![refresh](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/githubPush.PNG)
 
 ### 參考網址
 [傻瓜GIT教學](https://zhuanghongkuan1.gitbooks.io/demo0115/content/chapter4/433.html) 
