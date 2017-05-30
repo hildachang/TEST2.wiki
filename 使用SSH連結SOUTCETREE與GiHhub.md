@@ -1,4 +1,4 @@
-#####一、 產生金鑰
+##一、 產生金鑰
 1. 在sourceTree中點選 [Tools] -> [Create or Import SSH Keys] (彈出PuTTY Key Generator視窗) -> [Generator]
 pic(genkey)
 
@@ -13,13 +13,13 @@ pic(genkey)
 	3.3 儲存私鑰 :	[Save priate key]
 	pic(key)
     
-#####二、將金鑰加入 GitHub
+##二、將金鑰加入 GitHub
 1. 進入GitHub裡面的 [Settings] pic(Settings)
 2. 選擇左側的 [SSH and GPG keys] -> 再點選右側的[New SSH Key] 
 3. 輸入金鑰資訊: 於[Title] 中輸入該金鑰的Title， 於 [Key] 中貼上剛剛複製的公鑰  pic(keyInform)
 4. 輸入完後按下 [Add SSH key]，金鑰就會出現在列表中了 pic(keylist)
 
-#####三、使用 GitHub 加入的金鑰連結 SourceTree
+##三、使用 GitHub 加入的金鑰連結 SourceTree
 1. 在 GitHub 中，進入想要於 SourceTree 操作的 repository，找到 [Clone or download] pic(cloneOrDownload)
 2. 選擇 [Use SSH] 後，複製連結 (開頭為git@github.com: xxx)  pic(clonewithssh)
 3. 設定本機電腦中的私鑰
@@ -30,5 +30,5 @@ pic(genkey)
 
 
 
-### 參考網址
+###參考網址
 代碼星球 http://codeplanet.me/archives/2014/11/sourcetree-connect-github-bitbucket-use-ssh-on-windows/
