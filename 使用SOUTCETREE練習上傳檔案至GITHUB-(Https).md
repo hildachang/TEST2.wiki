@@ -10,6 +10,8 @@
 4. 在SourceTree中Clone github的Repositories
 ![使用剛剛複製的URL，並設定本機位置](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/clone.PNG)
 
+若要使用ssh連結，請參考這篇 "[使用SSH連結SOUTCETREE與GiHhub](https://github.com/hildachang/TEST2/wiki/%E4%BD%BF%E7%94%A8SSH%E9%80%A3%E7%B5%90SOUTCETREE%E8%88%87GiHhub)"
+
 5. 在SourceTree上就看到不同的畫面了
 ![範例圖](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Sample.PNG)
 
