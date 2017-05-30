@@ -1,5 +1,5 @@
 1. 下載 [SourceTree](https://www.sourcetreeapp.com/) 後完成基本設定 (Full Name and Email Address)
-![設定full name 和 email address](https://github.com/hildachang/TEST2/blob/master/temp/setting.PNG?raw=true)
+![設定full name 和 email address](https://github.com/hildachang/TEST2/blob/master/temp/setting.PNG)
 
 2. 在github上面new一個Repositories
 ![按下綠綠的new按鈕創建一個Repositories](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/New_Repositories.PNG)
@@ -14,7 +14,7 @@
 ![範例圖](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Sample.PNG)
 
 6. 在本機上新加檔案，在File Status的Unstaged files會有剛剛變更的檔案
-![在本機新加檔案](https://github.com/hildachang/TEST2/blob/master/temp/addFile.PNG?raw=true)
+![在本機新加檔案](https://github.com/hildachang/TEST2/blob/master/temp/addFile.PNG)
 ![目前檔案在Unstaged files內](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/changeFile.PNG)
 
 7. 按一下Stage All，檔案會跑到Staged files那邊
