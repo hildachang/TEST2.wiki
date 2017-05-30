@@ -1,7 +1,6 @@
 ## 一、 產生金鑰
 1. 在sourceTree中點選 [Tools] -> [Create or Import SSH Keys] (彈出PuTTY Key Generator視窗) -> [Generator]
-pic(genkey)
-
+![genkey](https://github.com/hildachang/TEST2/blob/master/temp/0530/genkey.PNG)
 2. 在產生的過程中，請不停移動滑鼠  pic(moveYourMouse)
 3. 金鑰產生完成後
 	3.1 設定與複製公鑰
