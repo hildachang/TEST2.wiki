@@ -7,7 +7,7 @@
 3. 複製Repositories的URL
 ![按下複製圖示按鈕即可複製URL](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/quick%20setup.PNG)
 
-* 若要使用ssh連結，請參考這篇 "[使用SSH連結SOUTCETREE與GiHhub](https://github.com/hildachang/TEST2/wiki/%E4%BD%BF%E7%94%A8SSH%E9%80%A3%E7%B5%90SOUTCETREE%E8%88%87GiHhub)"
+ * 若要使用ssh連結，請參考"[使用SSH連結SOUTCETREE與GiHhub](https://github.com/hildachang/TEST2/wiki/%E4%BD%BF%E7%94%A8SSH%E9%80%A3%E7%B5%90SOUTCETREE%E8%88%87GiHhub)"
 
 4. 在SourceTree中Clone github的Repositories
 ![使用剛剛複製的URL，並設定本機位置](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/clone.PNG)
