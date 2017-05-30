@@ -18,7 +18,7 @@
 
 ![Settings](https://github.com/hildachang/TEST2/blob/master/temp/0530/setting.PNG)
 
-2. 選擇左側的 [SSH and GPG keys] -> 再點選右側的[New SSH Key] __
+2. 選擇左側的 [SSH and GPG keys] -> 再點選右側的[New SSH Key]
 3. 輸入金鑰資訊: 於[Title] 中輸入該金鑰的Title， 於 [Key] 中貼上剛剛複製的公鑰  
 ![keyInform](https://github.com/hildachang/TEST2/blob/master/temp/0530/keyInform.PNG)
 
