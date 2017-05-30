@@ -14,7 +14,7 @@
 ![範例圖](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/Sample.PNG)
 
 6. 在本機上新加檔案，在File Status的Unstaged files會有剛剛變更的檔案
-![在本機新加檔案](https://github.com/hildachang/TEST2/blob/master/temp/addFile.PNG)
+![在本機加新檔案](https://github.com/hildachang/TEST2/blob/master/temp/0501/addFile.PNG)
 ![目前檔案在Unstaged files內](https://raw.githubusercontent.com/hildachang/TEST2/ffcc7090889718dbe9693184458bb61abfd774ec/temp/changeFile.PNG)
 
 7. 按一下Stage All，檔案會跑到Staged files那邊
