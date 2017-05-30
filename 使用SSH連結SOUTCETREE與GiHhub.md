@@ -1,7 +1,9 @@
 ## 一、 產生金鑰
 1. 在sourceTree中點選 [Tools] -> [Create or Import SSH Keys] (彈出PuTTY Key Generator視窗) -> [Generator]
 ![genkey](https://github.com/hildachang/TEST2/blob/master/temp/0530/genkey.PNG)
-2. 在產生的過程中，請不停移動滑鼠  pic(moveYourMouse)
+2. 在產生的過程中，請不停移動滑鼠 
+![moveYourMouse](https://github.com/hildachang/TEST2/blob/master/temp/0530/moveYourMouse.PNG)
+
 3. 金鑰產生完成後
 	3.1 設定與複製公鑰
     key comment : 金鑰註解。
@@ -10,8 +12,7 @@
     public key for pasting into OpenSSH authorized\_key file:複製公鑰，先記於記事本內
 	3.2 儲存公鑰 :  [Save publie key]
 	3.3 儲存私鑰 :	[Save priate key]
-	pic(key)
-    
+	![key](https://github.com/hildachang/TEST2/blob/master/temp/0530/key.PNG) 
 ## 二、將金鑰加入 GitHub
 1. 進入GitHub裡面的 [Settings] pic(Settings)
 2. 選擇左側的 [SSH and GPG keys] -> 再點選右側的[New SSH Key] 
