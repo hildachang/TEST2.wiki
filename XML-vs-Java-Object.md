@@ -2,29 +2,32 @@
 XML Schema 是在定義 XML Document 的內容架構，XML Schema 文件的附檔名是 xsd，所以 XML Schema 也可以稱為XSD (XML Schema Definition)
 
 ### 二、利用 XML 生成 XSD
-網路上有許多線上免費的工具可以由 XML 生成XSD) 
+網路上有許多線上免費的工具可以由 XML 生成XSD
 
 [freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output) 
-將 XML 放上去，按下 Generator XSD，即可生成XSD了。
+將 XML 放上去，按下 Generator XSD，即可生成XSD了。<br>
 
-[XML Schema Generator](http://xml.mherman.org/) 生成方式也是差不多，除了XSD外 還能生成其他像是RNG、RNC、DTD，另外還可以下載生成的 XSD 檔
+[XML Schema Generator](http://xml.mherman.org/) 生成方式也是差不多，除了XSD外 還能生成其他像是RNG、RNC、DTD，另外還可以下載生成的 XSD 檔<br>
+
+![GenXSD](https://github.com/hildachang/TEST2/blob/master/temp/0703/4_GenXSD.PNG?raw=true)
+![GenXSDDone](https://github.com/hildachang/TEST2/blob/master/temp/0703/5_GenXSDDone.PNG?raw=true)
+
 
 ### 三、XSD 轉 Java
 假設你已經有了一份XSD，可以進行入下步驟將其轉成 Java Object。<br>
-![XSD file](https://github.com/hildachang/TEST2/blob/master/temp/0703/0_xsdFile.PNG?raw=true)
 1. 進入JAVA\JDK<br>
 如果沒有另外換過路徑，路徑通常是 C:\Program Files\Java\ ， 在這一層裡找到你的JDK 資料夾。並將要轉檔的資料準備好放入 BIN 資料夾中。<br>
-![JDK File](https://github.com/hildachang/TEST2/blob/master/temp/0703/1_jdkFile.PNG?raw=true)
-2. 於 BIN 中執行 CMD 指令如下<br><br>
-xjc -p + JAVA 應存路徑 + XSD儲存相對位置
+2. 於 BIN 中執行 CMD 指令如下<br>
+xjc -p + JAVA 應存路徑 + XSD儲存相對位置<br>
 <pre><code> xjc -p tw.com.softleader.freesia.model.fatca FATCA\FatcaXML_v2.0.xsd </code></pre>
-若轉換後要為UTF 8 ，則指令如下<br><br>
-xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置
+若轉換後要為UTF 8 ，則指令如下<br>
+xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置<br>
 <pre><code> xjc -p tw.com.softleader.freesia.model.fatca -encoding UTF-8 FATCA\FatcaXML_v2.0.xsd </code></pre>
-下完指令後，就會在 BIN 內 自動產生 JAVA 應存路徑的資料夾，與 JAVA Object了
-
-
-
+![cmd](https://github.com/hildachang/TEST2/blob/master/temp/0703/2_cmd.PNG?raw=true)  <br>
+下完指令後，就會在 BIN 內 自動產生 JAVA 應存路徑的資料夾，與 JAVA Object了<br>
+<![Java Object](https://github.com/hildachang/TEST2/blob/master/temp/0703/3_javaObject.PNG?raw=true) <br>
+<br>
+<br>
 ### 參考網址
 [JAXB 新手學習筆記](https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455) <br>
 [ITEYE 部落格 luyuwww](http://luyuwww.iteye.com/blog/1988355) <br>
