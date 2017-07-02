@@ -25,7 +25,7 @@ xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置<br>
 <pre><code> xjc -p tw.com.softleader.freesia.model.fatca -encoding UTF-8 FATCA\FatcaXML_v2.0.xsd </code></pre>
 ![cmd](https://github.com/hildachang/TEST2/blob/master/temp/0703/2_cmd.PNG?raw=true)  <br>
 下完指令後，就會在 BIN 內 自動產生 JAVA 應存路徑的資料夾，與 JAVA Object了<br>
-<![Java Object](https://github.com/hildachang/TEST2/blob/master/temp/0703/3_javaObject.PNG?raw=true) <br>
+![Java Object](https://github.com/hildachang/TEST2/blob/master/temp/0703/3_javaObject.PNG?raw=true) <br>
 <br>
 <br>
 ##### 參考網址
