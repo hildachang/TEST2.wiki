@@ -1,7 +1,7 @@
-### 一、介紹
+## 一、介紹
 XML Schema 是在定義 XML Document 的內容架構，XML Schema 文件的附檔名是 xsd，所以 XML Schema 也可以稱為XSD (XML Schema Definition)
 
-### 二、利用 XML 生成 XSD
+## 二、利用 XML 生成 XSD
 網路上有許多線上免費的工具可以由 XML 生成XSD
 
 [freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output) 
@@ -13,7 +13,7 @@ XML Schema 是在定義 XML Document 的內容架構，XML Schema 文件的附�
 ![GenXSDDone](https://github.com/hildachang/TEST2/blob/master/temp/0703/5_GenXSDDone.PNG?raw=true)
 
 
-### 三、XSD 轉 Java
+## 三、XSD 轉 Java
 假設你已經有了一份XSD，可以進行入下步驟將其轉成 Java Object。<br>
 1. 進入JAVA\JDK<br>
 如果沒有另外換過路徑，路徑通常是 C:\Program Files\Java\ ， 在這一層裡找到你的JDK 資料夾。並將要轉檔的資料準備好放入 BIN 資料夾中。<br>
@@ -28,7 +28,7 @@ xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置<br>
 <![Java Object](https://github.com/hildachang/TEST2/blob/master/temp/0703/3_javaObject.PNG?raw=true) <br>
 <br>
 <br>
-### 參考網址
+##### 參考網址
 [JAXB 新手學習筆記](https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455) <br>
 [ITEYE 部落格 luyuwww](http://luyuwww.iteye.com/blog/1988355) <br>
 XML 生成 XSD 的小工具: <br>[freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output)、
