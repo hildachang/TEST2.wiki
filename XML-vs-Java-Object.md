@@ -26,8 +26,7 @@ xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置
 
 
 ### 參考網址
-[JAXB 新手學習筆記](https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455)
-[ITEYE 部落格 luyuwww](http://luyuwww.iteye.com/blog/1988355)
-XML 生成 XSD 的小工具
-[freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output)
-[XML Schema Generator](http://xml.mherman.org/)
+[JAXB 新手學習筆記](https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455) <br>
+[ITEYE 部落格 luyuwww](http://luyuwww.iteye.com/blog/1988355) <br>
+XML 生成 XSD 的小工具: <br>[freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output)、
+[XML Schema Generator](http://xml.mherman.org/)<br>
