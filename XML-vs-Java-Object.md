@@ -1,16 +1,15 @@
-### XML vs. JAVA Object
-#####一、介紹
+### 一、介紹
 XML Schema 是在定義 XML Document 的內容架構，XML Schema 文件的附檔名是 xsd，所以 XML Schema 也可以稱為XSD (XML Schema Definition)
 
-#####二、利用 XML 生成 XSD
+### 二、利用 XML 生成 XSD
 網路上有許多線上免費的工具可以由 XML 生成XSD) 
 
-freeformatter (https://www.freeformatter.com/xsd-generator.html#ad-output
+[freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output) 
 將 XML 放上去，按下 Generator XSD，即可生成XSD了。
 
-XML Schema Generator (http://xml.mherman.org/) 生成方式也是差不多，除了XSD外 還能生成其他像是RNG、RNC、DTD，另外還可以下載生成的 XSD 檔
+[XML Schema Generator](http://xml.mherman.org/) 生成方式也是差不多，除了XSD外 還能生成其他像是RNG、RNC、DTD，另外還可以下載生成的 XSD 檔
 
-#####三、XSD 轉 Java
+### 三、XSD 轉 Java
 假設你已經有了一份XSD，可以進行入下步驟將其轉成 Java Object。
 
 1. 進入JAVA\JDK
@@ -27,8 +26,8 @@ xjc -p + JAVA 應存路徑 + 加入 UTF 8 + XSD儲存相對位置
 
 
 ### 參考網址
-JAXB 新手學習筆記 https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455
-ITEYE 部落格 luyuwww  http://luyuwww.iteye.com/blog/1988355
+[JAXB 新手學習筆記](https://www.javaworld.com.tw/jute/post/view?bid=19&id=293455)
+[ITEYE 部落格 luyuwww](http://luyuwww.iteye.com/blog/1988355)
 XML 生成 XSD 的小工具
-freeformatter https://www.freeformatter.com/xsd-generator.html#ad-output
-XML Schema Generator http://xml.mherman.org/
+[freeformatter](https://www.freeformatter.com/xsd-generator.html#ad-output)
+[XML Schema Generator](http://xml.mherman.org/)
