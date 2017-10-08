@@ -261,7 +261,7 @@
 			messages.add(Message.builder().code("orgPassword").value("與原始密碼不符").build());
 		}
     
-### 七、 其他補充: Role 權限更改
+### 七、 Role 權限更改
 
 1. 避免更新時，該使用者的角色有異常
 
