@@ -1,15 +1,3 @@
-### 提要:<br>
-UserDetailsService  -> 需要實作 (註冊) <br>
-configure  (HttpSecurity，確保只能用form之類的方法連近來)<br>
-SpringAuthenticationProvider   (驗證登入成功或失敗)<br>
-BCryptPasswordEncoder passwordEncoder  (密碼不能存明碼)<br>
-csrf (建立token，避免攻擊, 18.4.3  logout也要寫)<br>
-web 需註冊filter 並對所有攔截  (6.2.1  web.xml Configuration)<br>
-authentication 做登入驗證 (6.2.5)<br>
-tablib (30)<br>
-principal 得到角色<br>
-<br>
-
 ### 一、Entity  (User & Role -> 多對多關係)
 1. UserEntity 要實作 UserDetails<br>
     `public class UserEntity extends GenericEntity implements SocialUserDetails`
@@ -273,7 +261,7 @@ principal 得到角色<br>
 			messages.add(Message.builder().code("orgPassword").value("與原始密碼不符").build());
 		}
     
-### 八、 其他補充: Role 權限更改
+### 七、 其他補充: Role 權限更改
 
 1. 避免更新時，該使用者的角色有異常
 
