@@ -1,6 +1,6 @@
 ### 一、Entity  (User & Role -> 多對多關係)
 1. UserEntity 要實作 UserDetails<br>
-    `public class UserEntity extends GenericEntity implements SocialUserDetails`
+    `public class UserEntity extends GenericEntity implements UserDetails`
     
    要有的屬性<br>
    會員帳號(String)、 會員密碼(String)、 是否啟用(Boolean)、 角色(RoleEntity)<br>
